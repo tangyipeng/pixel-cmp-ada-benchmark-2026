@@ -1,7 +1,14 @@
 # 2026 Empirical Benchmark: Tracking-Pixel Leaks, CMP Bypass & ADA Overlay Defects (N = 125 Live US Sites)
 
-> **Hosted 30-Second Live Scanner:** [https://audit.hearthscalestudio.com/](https://audit.hearthscalestudio.com/)  
-> **Full Web Benchmark Study:** [https://audit.hearthscalestudio.com/benchmarks/2026-pixel-cmp-ada-audit.html](https://audit.hearthscalestudio.com/benchmarks/2026-pixel-cmp-ada-audit.html)
+[![Run Free 30s Live Audit](https://img.shields.io/badge/Run%20Free%2030s%20Browser%20HAR%20Audit-TagProof-0ea5e9?style=for-the-badge)](https://audit.hearthscalestudio.com/?ref=gh_badge)
+[![2026 Full Benchmark](https://img.shields.io/badge/125--Site%20Benchmark-Live%20Data-10b981?style=for-the-badge)](https://audit.hearthscalestudio.com/benchmarks/2026-pixel-cmp-ada-audit.html?ref=gh_badge)
+
+<a href="https://audit.hearthscalestudio.com/?ref=gh_hero">
+  <img src="https://audit.hearthscalestudio.com/og-preview.png" alt="TagProof 3-State Browser HAR, CMP Race & ADA DOM Auditor" width="100%" />
+</a>
+
+> **Don't want to set up Playwright locally?** Paste any public URL at **[audit.hearthscalestudio.com](https://audit.hearthscalestudio.com/?ref=gh_top)** (zero login, ~25s headless Chromium run across Cold Load, California `Sec-GPC: 1`, and Reject All + Reload — or click **"View Instant Sample Report"** on the homepage).  
+> **Full Web Benchmark Study:** [audit.hearthscalestudio.com/benchmarks/2026-pixel-cmp-ada-audit.html](https://audit.hearthscalestudio.com/benchmarks/2026-pixel-cmp-ada-audit.html?ref=gh_top)
 
 This repository documents anonymized, first-party empirical findings from running an automated **3-State Headless Chromium HAR + DOM Audit** across **72 US medical/aesthetic websites** and **53 live US Shopify stores** in late 2026, alongside a minimal Playwright reference script to reproduce `Sec-GPC: 1` HAR capture locally.
 
